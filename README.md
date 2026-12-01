@@ -8,17 +8,21 @@ I'm a commercial film director and AI tinkerer. I don't come from a traditional 
 
 ---
 
-## 🆕 New: Hermes Composer Predictions
+## 🆕 New: Composer Predictions (Hermes & DeepSeek Harness)
 
-Context-aware next-step prompts for Hermes Desktop. Click a suggestion to populate an editable draft — it never auto-sends, keeping you in control of every turn.
+Context-aware next-step prompt chips for desktop AI agents. Hover to compare full prompts, click or press `Option/Alt+1..4` to populate an editable draft — never auto-sends, with `0B` prompt-cache drift.
 
-🧩 [**hermes-composer-predictions**](https://github.com/xuhuawork/hermes-composer-predictions): Open-source plugin listed in the [official Hermes plugin catalog](https://hermes-agent.nousresearch.com/docs/plugins/composer-predictions).
+🧩 [**hermes-composer-predictions**](https://github.com/xuhuawork/hermes-composer-predictions): Official catalog plugin for Hermes Desktop ([official plugin page](https://hermes-agent.nousresearch.com/docs/plugins/composer-predictions)).
+
+⚡ [**dsh-composer-predictions**](https://github.com/xuhuawork/dsh-composer-predictions): Native dual-side Cordis + Typert port for DeepSeek Harness Desktop & Web, sharing the same unified `I✦` interaction language.
 
 ---
 
 ## ⭐ Featured projects
 
 🧩 [**hermes-composer-predictions**](https://github.com/xuhuawork/hermes-composer-predictions) - Context-aware next-step prompt suggestions for Hermes Desktop. Click to edit, never auto-send
+
+⚡ [**dsh-composer-predictions**](https://github.com/xuhuawork/dsh-composer-predictions) - Native DeepSeek Harness Desktop & Web port of Composer Predictions (`Option/Alt+1..4`, fast-model sidecar routing, 0B cache drift)
 
 🧭 [**turncue**](https://github.com/xuhuawork/turncue) - Local MCP widget for Codex Desktop that surfaces editable bilingual next-step cards after each response
 
@@ -31,6 +35,8 @@ Context-aware next-step prompts for Hermes Desktop. Click a suggestion to popula
 Tools built around one habit: let AI propose sharper next moves, keep humans in charge of hitting send.
 
 🧩 [**hermes-composer-predictions**](https://github.com/xuhuawork/hermes-composer-predictions) - Next-step prompt strip for Hermes Desktop (MIT, official catalog plugin)
+
+⚡ [**dsh-composer-predictions**](https://github.com/xuhuawork/dsh-composer-predictions) - Next-step prompt strip for DeepSeek Harness Desktop & Web (MIT, Cordis + Typert bundle)
 
 🧭 [**turncue**](https://github.com/xuhuawork/turncue) - Editable bilingual next-step navigation widget for Codex Desktop (MIT)
 
