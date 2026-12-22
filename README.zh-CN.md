@@ -2,9 +2,11 @@
 
 [English](README.md) · **中文**
 
-我是一名商业影视导演，也是 AI 交互工具创作者（**ACM CHI 2027**）。并非传统软件工程出身，借助编程智能体把来自影视创作与人机协同工作流的想法做成真正可用的软件——对我而言，代码是与电影并行的另一种表达媒介。
+**广告导演 · AI 智能体架构师** · **ACM CHI 2027**
 
-🎬 [导演作品集](https://github.com/xuhuawork/shenxuhua-portfolio) · ✉️ [邮箱](mailto:xuhuaworka@gmail.com) · 💻 [GitHub](https://github.com/xuhuawork)
+我为国际品牌和游戏项目调度六十到八十人的制作团队。现在，我正在探索如何导演一支由 AI 智能体组成的团队。
+
+🎬 [导演作品集](https://cv.xuhua.fun/) · ✉️ [邮箱](mailto:xuhuaworka@gmail.com) · 💻 [GitHub](https://github.com/xuhuawork)
 
 ---
 

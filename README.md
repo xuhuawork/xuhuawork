@@ -2,9 +2,11 @@
 
 **English** · [中文](README.zh-CN.md)
 
-I'm a commercial film director and AI interaction builder (**ACM CHI 2027**). I don't come from a traditional engineering background—with coding agents, I turn ideas from filmmaking and human-AI workflows into working software. For me, code is another medium of expression alongside film.
+**Commercial Director & AI Agent Architect** · **ACM CHI 2027**
 
-🎬 [Portfolio](https://github.com/xuhuawork/shenxuhua-portfolio) · ✉️ [Email](mailto:xuhuaworka@gmail.com) · 💻 [GitHub](https://github.com/xuhuawork)
+I direct crews of 60–80 people for global brands and games. Now I'm exploring how to direct teams of AI agents.
+
+🎬 [Director Portfolio](https://cv.xuhua.fun/) · ✉️ [Email](mailto:xuhuaworka@gmail.com) · 💻 [GitHub](https://github.com/xuhuawork)
 
 ---
 
