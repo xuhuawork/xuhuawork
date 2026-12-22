@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh-CN.md)
 
-I'm a commercial film director and AI tinkerer. I don't come from a traditional engineering background, and with coding agents I turn ideas from filmmaking and daily AI workflows into working software. For me, code is another medium of expression alongside film.
+I'm a commercial film director and AI interaction builder (**ACM CHI 2027**). I don't come from a traditional engineering background—with coding agents, I turn ideas from filmmaking and human-AI workflows into working software. For me, code is another medium of expression alongside film.
 
 🎬 [Portfolio](https://github.com/xuhuawork/shenxuhua-portfolio) · ✉️ [Email](mailto:xuhuaworka@gmail.com) · 💻 [GitHub](https://github.com/xuhuawork)
 
@@ -10,9 +10,9 @@ I'm a commercial film director and AI tinkerer. I don't come from a traditional 
 
 ## 🆕 New: Composer Predictions (Hermes & DeepSeek Harness)
 
-Context-aware next-step prompt chips for desktop AI agents. Hover to compare full prompts, click or press `Option/Alt+1..4` to populate an editable draft — never auto-sends, with `0B` prompt-cache drift.
+Context-aware next-step prompt cards for desktop AI agents. Navigate with `Tab` + arrow keys or click to populate an editable draft with tactile micro-motion — never auto-sends, with `0B` prompt-cache drift.
 
-🧩 [**hermes-composer-predictions**](https://github.com/xuhuawork/hermes-composer-predictions): Official catalog plugin for Hermes Desktop ([official plugin page](https://hermes-agent.nousresearch.com/docs/plugins/composer-predictions)).
+🧩 [**hermes-composer-predictions**](https://github.com/xuhuawork/hermes-composer-predictions): Official catalog plugin for Hermes Desktop ([official plugin page](https://hermes-agent.nousresearch.com/marketplace/composer-predictions)).
 
 ⚡ [**dsh-composer-predictions**](https://github.com/xuhuawork/dsh-composer-predictions): Native dual-side Cordis + Typert port for DeepSeek Harness Desktop & Web, sharing the same unified `I✦` interaction language.
 
